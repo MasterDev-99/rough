@@ -8,6 +8,5 @@ export declare class HachureFiller implements PatternFiller {
     fillEllipse(cx: number, cy: number, width: number, height: number, o: Options): OpSet;
     protected _fillPolygon(points: Point[], o: Options, connectEnds?: boolean): OpSet;
     protected _fillEllipse(cx: number, cy: number, width: number, height: number, o: Options, connectEnds?: boolean): OpSet;
-    private getIntersectingLines;
-    private affine;
+    private renderLines;
 }
